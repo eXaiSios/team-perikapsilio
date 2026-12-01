@@ -3,8 +3,8 @@ backend:
   repo: eXaiSios/team-perikapsilio
   branch: main
 
-media_folder: "assets/uploads"
-public_folder: "/assets/uploads"
+media_folder: "Assets/uploads"
+public_folder: "/Assets/uploads"
 
 collections:
   - name: "content"
