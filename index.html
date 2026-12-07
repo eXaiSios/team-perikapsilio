@@ -35,8 +35,8 @@
   <ul class="nav-links" id="nav-links">
     <li><a href="./" class="nav-link active">HOME</a></li>
     <li><a href="events/" class="nav-link">EVENTS</a></li>
-    <li><a href="tournaments/" class="nav-link">TOURNAMENTS</a></li>
-    <li><a href="news/" class="nav-link">NEWS</a></li>
+    <!-- <li><a href="tournaments/" class="nav-link">TOURNAMENTS</a></li> -->
+    <!-- <li><a href="news/" class="nav-link">NEWS</a></li> -->
     <li><a href="about/" class="nav-link">ABOUT</a></li>
     <li><a href="members/" class="nav-link">MEMBERS</a></li>
     <li><a href="contact/" class="nav-link">CONTACT</a></li>
@@ -47,17 +47,13 @@
 <header class="hero">
   <div class="hero-inner">
     <div class="pixel-logo" aria-hidden="true">
-      <div class="logo-block">
-        <div class="lb lb1"></div><div class="lb lb2"></div><div class="lb lb3"></div>
-        <div class="lb lb4"></div><div class="lb lb5"></div><div class="lb lb6"></div>
-        <div class="lb lb7"></div><div class="lb lb8"></div><div class="lb lb9"></div>
-      </div>
+      <img src="Assets/coin.png" alt="" class="pixel-logo-img">
     </div>
     <p class="hero-sub vt">TEAM PERIKAPSILIO</p>
     <h1 class="hero-title press">LEVEL UP.<br>PLAY HARD.<br>WIN TOGETHER.</h1>
     <p class="hero-desc vt">Greece's premier esports collective — competing, creating, and building community.</p>
     <div class="hero-btns">
-      <a href="tournaments/" class="btn btn-primary press">JOIN THE FIGHT</a>
+      <a href="events/" class="btn btn-primary press">EXPLORE EVENTS</a>
       <a href="about/" class="btn btn-ghost press">ABOUT US</a>
     </div>
   </div>
@@ -67,33 +63,62 @@
 <!-- FEATURED SECTIONS -->
 <main>
 
-  <!-- EVENTS, TOURNAMENTS AND NEWS IN ONE ROW -->
-  <div class="home-feed">
-    <section class="feed-col" id="events-preview">
+  <!-- UPCOMING EVENTS -->
+  <section class="section" id="events-preview">
+    <div class="section-header">
+      <span class="section-tag press">◄ UPCOMING ►</span>
       <h2 class="section-title press">EVENTS</h2>
-      <div class="cards-grid" id="home-events">
-        <div class="card-loading press">LOADING...</div>
-      </div>
+      <p class="section-sub vt">LAN nights, workshops, and community sessions at CSD UoC.</p>
+    </div>
+    <div class="cards-grid" id="home-events">
+      <div class="card-loading press">LOADING...</div>
+    </div>
+    <div class="section-footer">
       <a href="events/" class="btn btn-ghost press">ALL EVENTS -></a>
-    </section>
+    </div>
+  </section>
 
-    <section class="feed-col" id="tournaments-preview">
-      <h2 class="section-title press">TOURNAMENTS</h2>
-      <div class="cards-grid" id="home-tournaments">
-        <div class="card-loading press">LOADING...</div>
+  <!-- WHAT WE DO -->
+  <section class="section section-alt" id="home-highlights">
+    <div class="section-header">
+      <span class="section-tag press">◄ UNIVERSITY ESPORTS ►</span>
+      <h2 class="section-title press">BUILT FOR COMPETITORS</h2>
+      <p class="section-sub vt">Helping independent student players and squads reach bigger stages.</p>
+    </div>
+    <div class="cards-grid home-highlights-grid">
+      <article class="card card-event" onclick="window.location='members/'">
+        <span class="card-badge">01 // COMPETE</span>
+        <h3 class="card-title">OFFICIAL ROSTERS</h3>
+        <p class="card-desc vt">Step into university and regional competitions with structured team support and an official banner behind you.</p>
+        <span class="card-link press">MEET THE TEAM -></span>
+      </article>
+      <article class="card card-tourney" onclick="window.location='events/'">
+        <span class="card-badge">02 // COMMUNITY</span>
+        <h3 class="card-title">EVENTS &amp; LANS</h3>
+        <p class="card-desc vt">From tactical workshops to local LAN nights and casual gaming sessions — built by students, for players.</p>
+        <span class="card-link press">SEE EVENTS -></span>
+      </article>
+      <article class="card card-news" onclick="window.location='contact/'">
+        <span class="card-badge">03 // RECRUIT</span>
+        <h3 class="card-title">JOIN THE SQUAD</h3>
+        <p class="card-desc vt">Have an independent squad or looking for teammates at CSD UoC? Reach out and enter the arena with us.</p>
+        <span class="card-link press">APPLY NOW -></span>
+      </article>
+    </div>
+  </section>
+
+  <!-- DISCORD CTA -->
+  <section class="section">
+    <div class="cta-box">
+      <span class="section-tag press">◄ PRESS START ►</span>
+      <h2 class="section-title press">READY TO PLAY?</h2>
+      <p class="vt cta-desc">Jump into our Discord server to meet the squad, join community nights, or sign up for upcoming university rosters.</p>
+      <div class="hero-btns" style="margin-bottom:0">
+        <a href="https://discord.gg/UD5YmCtFUv" target="_blank" rel="noopener noreferrer" class="btn btn-primary press">JOIN DISCORD</a>
+        <a href="contact/" class="btn btn-ghost press">CONTACT US</a>
       </div>
-      <a href="tournaments/" class="btn btn-ghost press">ALL TOURNAMENTS -></a>
-    </section>
-
-    <section class="feed-col" id="news-preview">
-      <h2 class="section-title press">NEWS</h2>
-      <div class="news-grid" id="home-news">
-        <div class="card-loading press">LOADING...</div>
-      </div>
-      <a href="news/" class="btn btn-ghost press">ALL NEWS -></a>
-    </section>
-
-  </div>
+    </div>
+  </section>
 
 </main>
 
@@ -105,8 +130,8 @@
     </div>
     <nav class="footer-nav" aria-label="Footer navigation">
       <a href="events" class="footer-link vt">EVENTS</a>
-      <a href="tournaments" class="footer-link vt">TOURNAMENTS</a>
-      <a href="news" class="footer-link vt">NEWS</a>
+      <!-- <a href="tournaments" class="footer-link vt">TOURNAMENTS</a> -->
+      <!-- <a href="news" class="footer-link vt">NEWS</a> -->
       <a href="about" class="footer-link vt">ABOUT</a>
       <a href="members" class="footer-link vt">MEMBERS</a>
       <a href="contact" class="footer-link vt">CONTACT</a>
